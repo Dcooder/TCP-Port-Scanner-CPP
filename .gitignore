@@ -1,0 +1,17 @@
+#Build output
+*.exe
+*.o
+*.obj
+
+#VS Code local settings
+.vscode/*.log
+
+#Windows
+Thumbs.db
+Desktop.ini
+
+#Debug file
+*.pdb
+
+#Temporary files
+*.tmp
